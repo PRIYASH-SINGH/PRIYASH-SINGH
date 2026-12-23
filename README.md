@@ -171,7 +171,10 @@ A curated repository of clean, structured Java implementations covering core dat
 
 | Role | Organisation | Timeline | Focus & Impact |
 | :--- | :--- | :--- | :--- |
-| **Technical Core Member & Event Coordinator** | Genesis Technical Society, IMSEC | Present | Organized *Ctrl+Alt+Defeat: Tech Wars* under Techspardha 2K26; technical event execution & mentoring · `Leadership` `Event Ops` `Tech Community` |
+| **Technical Core Member & Event Coordinator** | Genesis Technical Society, IMSEC | Present | Led & conducted *Ctrl+Alt+Defeat: Tech Wars* under Techspardha 2K26; technical event execution & mentoring · `Leadership` `Event Ops` `Tech Community` |
+| **Java Full Stack Development Intern** | AICTE & EduSkills | Jun – Aug 2026 (8 Weeks) | Core & Advanced Java, Spring Boot, Hibernate, MySQL, HTML/CSS/Bootstrap/JS, Git; built the *File Metadata Analyzer* project · `Java` `Spring Boot` `Hibernate` `MySQL` |
+| **Cybersecurity & Ethical Hacking Intern** | AICTE & EduSkills | Completed Mar 2026 (10 Weeks) | Kali Linux, vulnerability assessment, web app pentesting, network security fundamentals, and capstone project · `Kali Linux` `Pentesting` `Network Security` |
+| **Campus Ambassador** | CampusCrew (IMSEC Ghaziabad) | Present | Campus outreach & student tech engagement (UID: `115 324`) · `Community` `Outreach` |
 | **Software Development Intern** | Nimblize | June 2026 | Backend concepts, engineering workflow, and technical collaboration · `Backend` `Engineering Workflow` `Git` |
 | **Software Development Intern — Self Projects** | Prodigy Infotech | July 2026 | Building practical projects and strengthening GitHub-based development habits · `Java` `Python` `GitHub` |
 | **Member** | Qubits Technical Community | February 2026 | Peer learning, technical discussions, and collaborative problem-solving · `DSA` `Peer Learning` |
@@ -188,10 +191,14 @@ A curated repository of clean, structured Java implementations covering core dat
 
 | Recognition | Details |
 | :--- | :--- |
+| **HackerRank Orchestrate (2026)** | Best Finish **#491 / 4,459** (Top ~11%, Dec 2026); **3/6 editions attended** with **47.59 hours** building and deploying AI agents under live constraints |
 | **2nd Place — Prompt Battle** | Secured 2nd place at **Tech Triumph** Prompt Battle |
-| **Smart India Hackathon 2026** | Cleared the internal college round with **Team Tech Trishul** |
-| **TCS CodeVita** | Competitive programming participant |
-| **Event Lead Recognition** | Awarded certificate from the Director & HOD for leading *Ctrl+Alt+Defeat: Tech Wars* at **Techspardha 2K26** |
+| **HackIndore 4.0 (24-Hour National Hackathon)** | Shortlisted for Round 2 at **SGSITS Indore** (Sep 2026) |
+| **Smart India Hackathon (SIH) 2026** | Internal College Round Qualifier with **Team Tech Trishul** (Sep 2026) |
+| **Adobe University Hackathon 2026** | Qualified for Next Round (Aug 2026) |
+| **Hack Devengers 2.0 (MLH & Unstop)** | Certificate of Appreciation for project submission (Sep 2026) |
+| **TCS CodeVita** | Competitive Programming Participant |
+| **Event Lead Recognition** | Certificate from Director & HOD, IMSEC for leading *Ctrl+Alt+Defeat: Tech Wars* (**Techspardha 2K26**) |
 
 </div>
 
@@ -208,22 +215,23 @@ A curated repository of clean, structured Java implementations covering core dat
 **Core CS & Programming**
 <br />
 <img src="https://img.shields.io/badge/NPTEL-Data%20Structures%20%26%20Algorithms%20using%20Java-4F46E5?style=for-the-badge" alt="NPTEL DSA using Java" />
-<img src="https://img.shields.io/badge/HackerRank-Java%20(Basic)-5B21B6?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Java Basic" />
+<img src="https://img.shields.io/badge/HackerRank-Java%20(Basic)%20%7C%20Sep%202026%20%7C%20ID%3A%202A53A86BC2C5-5B21B6?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank Java Basic Skill Certification" />
 
 <br /><br />
 
-**Systems, Cloud & Security**
+**Systems & Linux**
 <br />
-<img src="https://img.shields.io/badge/Red%20Hat%20Academy-Linux-1E1B4B?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat Academy Linux" />
-<img src="https://img.shields.io/badge/AICTE%20EduSkills-Android%20Development-6C63FF?style=for-the-badge" alt="AICTE EduSkills Android Development" />
-<img src="https://img.shields.io/badge/AICTE%20EduSkills-Cyber%20Security-4F46E5?style=for-the-badge" alt="AICTE EduSkills Cyber Security" />
+<a href="https://www.credly.com/badges/2eb0a1a1-ae4f-4ef6-90cf-b450fcab9627"><img src="https://img.shields.io/badge/Red%20Hat%20Training-Linux%20Fundamentals%20RH104%20v9.1%20(Jun%202026%2C%2016h)-1E1B4B?style=for-the-badge&logo=redhat&logoColor=white" alt="Red Hat Training Linux Fundamentals RH104 v9.1" /></a>
 
 <br /><br />
 
-**AI & Industry Foundations**
+**AI, Machine Learning & Data**
 <br />
-<img src="https://img.shields.io/badge/Anthropic-AI%20Fluency-7C3AED?style=for-the-badge" alt="Anthropic AI Fluency" />
-<img src="https://img.shields.io/badge/IBM-SkillsBuild-1E1B4B?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillsBuild" />
+<a href="https://www.credly.com/badges/4320f55c-04ab-45e1-8d4f-c6784da21509"><img src="https://img.shields.io/badge/IBM%20SkillsBuild-Getting%20Started%20with%20AI%20(Aug%202026)-4F46E5?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM SkillsBuild Getting Started with Artificial Intelligence" /></a>
+<img src="https://img.shields.io/badge/Databricks-Get%20Started%20for%20Machine%20Learning%20(Nov%202026)-6C63FF?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Machine Learning" />
+<br />
+<img src="https://img.shields.io/badge/Anthropic-AI%20Fluency%3A%20Framework%20%26%20Foundations%20(Aug%202026)-7C3AED?style=for-the-badge" alt="Anthropic AI Fluency" />
+<img src="https://img.shields.io/badge/Infosys%20Springboard-Power%20BI%20Assessment%20(Dec%202026%2C%2084%25)-1E1B4B?style=for-the-badge" alt="Infosys Springboard Power BI Assessment 84%" />
 
 </div>
 
